@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "driver-2-ps1-toolkit",
+  "name": "Driver 2 Co-op Kit",
+  "system": "PlayStation",
+  "edition": "USA v1.0",
+  "mode": "2-8 players drive through cities together",
+  "requirements": "Driver 2 USA v1.0 ROM, PlayStation emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/driver-2-ps1-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
